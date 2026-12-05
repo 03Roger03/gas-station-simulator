@@ -1,0 +1,13 @@
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+# Visual Studio build output
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.pdb
